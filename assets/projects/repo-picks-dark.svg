@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img" aria-labelledby="repoTitle repoDesc">
+  <title id="repoTitle">Repo Picks conceptual visual</title>
+  <desc id="repoDesc">Abstract catalog plate for a weekly GitHub project list. Not an application screenshot.</desc>
+  <rect width="800" height="460" fill="#0B1624"/>
+  <rect x="16" y="16" width="768" height="428" fill="#122033" stroke="#2A3C50" stroke-width="1.5"/>
+  <text x="48" y="92" fill="#7EAFC4" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="48">CONCEPTUAL VISUAL</text>
+  <text x="48" y="168" fill="#F4F7FA" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="56">repo.</text>
+  <rect x="48" y="208" width="704" height="52" fill="#0B1624" stroke="#2A3C50" stroke-width="2"/>
+  <rect x="48" y="276" width="704" height="52" fill="#0B1624" stroke="#2A3C50" stroke-width="2"/>
+  <rect x="48" y="344" width="704" height="52" fill="#0B1624" stroke="#2A3C50" stroke-width="2"/>
+  <rect x="72" y="226" width="220" height="16" fill="#F4F7FA"/>
+  <rect x="72" y="294" width="180" height="16" fill="#F4F7FA"/>
+  <rect x="72" y="362" width="260" height="16" fill="#F4F7FA"/>
+  <rect x="640" y="226" width="80" height="16" fill="#7EAFC4"/>
+  <rect x="640" y="294" width="80" height="16" fill="#7EAFC4"/>
+  <rect x="640" y="362" width="80" height="16" fill="#7EAFC4"/>
+</svg>

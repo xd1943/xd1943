@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img" aria-labelledby="fxTitle fxDesc">
+  <title id="fxTitle">FX Grid conceptual visual</title>
+  <desc id="fxDesc">Abstract dashboard plate for an official exchange-rate and policy-rate tool. Not an application screenshot.</desc>
+  <rect width="800" height="460" fill="#F6F7F9"/>
+  <rect x="16" y="16" width="768" height="428" fill="#FFFFFF" stroke="#D7DEE6" stroke-width="1.5"/>
+  <text x="48" y="92" fill="#1D4E89" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="48">CONCEPTUAL VISUAL</text>
+  <text x="48" y="168" fill="#122033" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="56">fx.grid</text>
+  <rect x="48" y="208" width="704" height="196" fill="#F6F7F9" stroke="#D7DEE6" stroke-width="2"/>
+  <rect x="80" y="248" width="640" height="18" fill="#1D4E89"/>
+  <rect x="80" y="292" width="520" height="18" fill="#0F7A45"/>
+  <rect x="80" y="336" width="400" height="18" fill="#2C3C4C"/>
+</svg>

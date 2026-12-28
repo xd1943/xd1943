@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img" aria-labelledby="fsTitle fsDesc">
+  <title id="fsTitle">Field Safety PWA conceptual visual</title>
+  <desc id="fsDesc">Abstract form plate for a specification-stage field safety concept. Not an application screenshot.</desc>
+  <rect width="800" height="460" fill="#F6F7F9"/>
+  <rect x="16" y="16" width="768" height="428" fill="#FFFFFF" stroke="#D7DEE6" stroke-width="1.5"/>
+  <text x="48" y="92" fill="#1D4E89" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="48">CONCEPTUAL VISUAL</text>
+  <text x="48" y="168" fill="#122033" font-family="Consolas, 'Segoe UI Mono', monospace" font-size="52">Field Safety PWA</text>
+  <rect x="48" y="208" width="220" height="196" rx="18" fill="#F6F7F9" stroke="#1D4E89" stroke-width="3"/>
+  <rect x="76" y="244" width="164" height="16" fill="#D7DEE6"/>
+  <rect x="76" y="280" width="164" height="16" fill="#D7DEE6"/>
+  <rect x="76" y="316" width="112" height="16" fill="#D7DEE6"/>
+  <rect x="76" y="352" width="108" height="28" fill="#0F7A45"/>
+  <rect x="308" y="248" width="400" height="18" fill="#122033"/>
+  <rect x="308" y="300" width="320" height="18" fill="#2C3C4C"/>
+  <rect x="308" y="352" width="240" height="18" fill="#1D4E89"/>
+</svg>

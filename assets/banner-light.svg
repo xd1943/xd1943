@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Dan Xu</title>
+  <desc id="bannerDesc">Business Intelligence, Applied Technology, and Industrial Solutions</desc>
+  <defs>
+    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1D4E89" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="#F6F7F9"/>
+  <rect width="1280" height="320" fill="url(#gridLight)"/>
+  <rect x="24" y="24" width="1232" height="272" fill="none" stroke="#1D4E89" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M24 48V24H48M1232 24H1256V48M24 272V296H48M1232 296H1256V272" fill="none" stroke="#0F7A45" stroke-width="2"/>
+  <g transform="translate(64 108)">
+    <rect width="88" height="88" fill="#122033" stroke="#1D4E89" stroke-width="1.5"/>
+    <rect x="14" y="14" width="60" height="10" fill="#F6F7F9"/>
+    <rect x="14" y="14" width="10" height="60" fill="#F6F7F9"/>
+    <rect x="52" y="30" width="10" height="44" fill="#7EAFC4"/>
+    <rect x="14" y="64" width="48" height="10" fill="#0F7A45"/>
+  </g>
+  <text x="180" y="132" fill="#122033" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="56" font-weight="700" letter-spacing="2">DAN XU</text>
+  <text x="180" y="180" fill="#2C3C4C" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="22">Business Intelligence · Applied Technology · Industrial Solutions</text>
+  <rect x="180" y="204" width="220" height="3" fill="#0F7A45"/>
+  <text x="1216" y="72" fill="#1D4E89" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="18" text-anchor="end">xd1943</text>
+</svg>

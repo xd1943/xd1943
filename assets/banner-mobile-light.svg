@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Dan Xu</title>
+  <desc id="bannerDesc">Business Intelligence, Applied Technology, and Industrial Solutions</desc>
+  <defs>
+    <pattern id="gridLightMobile" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1D4E89" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="460" fill="#F6F7F9"/>
+  <rect width="720" height="460" fill="url(#gridLightMobile)"/>
+  <rect x="18" y="18" width="684" height="424" fill="none" stroke="#1D4E89" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M18 40V18H40M680 18H702V40M18 420V442H40M680 442H702V420" fill="none" stroke="#0F7A45" stroke-width="2"/>
+  <g transform="translate(40 44)">
+    <rect width="72" height="72" fill="#122033" stroke="#1D4E89" stroke-width="1.5"/>
+    <rect x="12" y="12" width="48" height="8" fill="#F6F7F9"/>
+    <rect x="12" y="12" width="8" height="48" fill="#F6F7F9"/>
+    <rect x="42" y="26" width="8" height="34" fill="#7EAFC4"/>
+    <rect x="12" y="52" width="38" height="8" fill="#0F7A45"/>
+  </g>
+  <text x="132" y="96" fill="#122033" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="48" font-weight="700">DAN XU</text>
+  <text x="680" y="72" fill="#1D4E89" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="44" text-anchor="end">xd1943</text>
+  <text x="40" y="196" fill="#2C3C4C" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="44">Business Intelligence</text>
+  <text x="40" y="256" fill="#2C3C4C" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="44">Applied Technology</text>
+  <text x="40" y="316" fill="#2C3C4C" font-family="Consolas, 'Segoe UI Mono', 'Liberation Mono', monospace" font-size="44">Industrial Solutions</text>
+  <rect x="40" y="352" width="180" height="4" fill="#0F7A45"/>
+</svg>
